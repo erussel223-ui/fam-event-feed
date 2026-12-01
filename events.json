@@ -1,9 +1,9 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-11-30T03:11:00.240477-05:00",
+  "last_updated": "2026-11-30T20:55:23.378697-05:00",
   "timezone": "America/Detroit",
-  "event_count": 10,
+  "event_count": 13,
   "counties_tracked": [
     "Ingham",
     "Wayne",
@@ -14,14 +14,14 @@
     "Ingham": 0,
     "Wayne": 0,
     "Oakland": 6,
-    "Washtenaw": 4
+    "Washtenaw": 7
   },
   "category_counts": {
-    "civic": 2,
+    "civic": 3,
     "community": 1,
     "volunteer": 3,
-    "fundraising": 2,
-    "party-meeting": 2
+    "fundraising": 3,
+    "party-meeting": 3
   },
   "sources": [
     {
@@ -99,6 +99,23 @@
   ],
   "events": [
     {
+      "id": "938636af8955285c",
+      "title": "OCDP Holiday Food Drive",
+      "county": "Oakland",
+      "date": "2026-11-30",
+      "time": "11:30",
+      "end_time": "",
+      "location": "",
+      "city": "",
+      "host": "Oakland County Democratic Party",
+      "type": "Public Event",
+      "category": "civic",
+      "source_name": "Oakland County Democratic Party",
+      "source_url": "https://www.oaklandcountydemocrats.org/events",
+      "event_url": "https://www.oaklandcountydemocrats.org/events/ocdp-holiday-food-drive",
+      "description": "From November 30 through December 21, the Oakland County Democratic Party is partnering with Gleaners Community Food Bank to help put food on the table for our neighbors across Southeast Michigan. 📲 Every $1 donated helps Gleaners provide three meals. Give online here 👇 https://fooddrives.gcfb.org/event/2026-oakland-county-democratic-party-holiday-virtual-food-drive/ 🥫 Coming to our Season of Gratitude holiday celebration on December 19? Bring two nonperishable food items for entry. Canned tuna, peanut butter, hearty soups, and oatmeal are among Gleaners’ most-requested items."
+    },
+    {
       "id": "ac110b9867626aaf",
       "title": "Membership Monday Happy Hour",
       "county": "Oakland",
@@ -114,23 +131,6 @@
       "source_url": "https://www.oaklandcountydemocrats.org/events",
       "event_url": "https://www.oaklandcountydemocrats.org/events/membership-monday-happy-hour",
       "description": "We’ll have the coffee on! Stop by the Oakland County Democratic Party office after work for our first Membership Monday Happy Hour. Catch up with friends from election season or come meet us for the first time. Bring a friend or swing by on your own. We’d love to see you. November 30 is the last day for 2027 Early Bird membership. You can join or renew while you’re here. Everyone is welcome, whether you’re already a member or just curious about OCDP. Monday, November 30, 2026 · 5:30–7:30 p.m. OCDP Headquarters 17100 W. 12 Mile Rd., Suite 5, Southfield, MI 48075 RSVP HERE: https://midems.controlshift.app/events/membership-monday-happy-hour-1"
-    },
-    {
-      "id": "25a5538afc3cf1a8",
-      "title": "Membership Monday Happy Hour",
-      "county": "Oakland",
-      "date": "2026-11-30",
-      "time": "5:30 PM",
-      "end_time": "7:30 PM",
-      "location": "17100 W 12 Mile Rd | 17100 W 12 Mile Rd, Southfield, MI 48076, USA | Southfield | MI | 48076",
-      "city": "Southfield",
-      "host": "Michigan Democratic Party",
-      "type": "Public Event",
-      "category": "civic",
-      "source_name": "Michigan Democratic Party",
-      "source_url": "https://midems.controlshift.app/calendars/mi-statewide",
-      "event_url": "https://midems.controlshift.app/events/membership-monday-happy-hour-1",
-      "description": "We’ll have the coffee on! Stop by the Oakland County Democratic Party office after work for our first Membership Monday Happy Hour. Catch up with friends from election season or come meet us for the first time. Bring a friend or swing by on your own. We’d love to see you. November 30 is the last day for 2027 Early Bird membership. You can join or renew while you’re here. Everyone is welcome, whether you’re already a member or just curious about OCDP. Monday, November 30, 2026 · 5:30–7:30 p.m. OCDP Headquarters 17100 W. 12 Mile Rd., Suite 5, Southfield, MI 48075"
     },
     {
       "id": "1e3db2e071d2e596",
@@ -201,6 +201,23 @@
       "description": "WCDP Annual Dinner! Sun, December 6, 5-8pm, 2nd Annual John D. Dingell Fundraising Dinner At this dangerous time in our nation’s history, we have never needed each other more. […]"
     },
     {
+      "id": "f69c87baf4d939ef",
+      "title": "Second Annual John D. Dingell Dinner Sunday December 6, 2026",
+      "county": "Washtenaw",
+      "date": "2026-12-06",
+      "time": "5:00 PM",
+      "end_time": "8:00 PM",
+      "location": "Ann Arbor | MI | 48105",
+      "city": "Ann Arbor",
+      "host": "Michigan Democratic Party",
+      "type": "Fundraising Event",
+      "category": "fundraising",
+      "source_name": "Michigan Democratic Party",
+      "source_url": "https://midems.controlshift.app/calendars/mi-statewide",
+      "event_url": "https://midems.controlshift.app/events/second-annual-john-d-dingell-dinner-sunday-december-6-2026",
+      "description": "The John D. Dingell dinner is our biggest fundraiser, and your support matters! We’re hosting our 2nd Annual John D. Dingell Dinner on Sunday, December 6, and our featured speaker is Maryland Governor Wes Moore. You may know him from his book, The Other Wes Moore. He’s a Rhodes Scholar, a combat veteran, and Maryland’s first Black governor, and people are talking about him as a possible presidential contender in 2028. Congresswoman Debbie Dingell and our state party chair, Curtis Hertel, will be speaking too. There will be a paid pre-dinner reception with Governor Moore from 5 – 6 pm. Dinner will be from 6 – 8 pm, vegan meals are available on request. We hope you will join us as a guest or a sponsor to build the resources to keep winning and pursue our shared commitment to protecting voting rights, civil rights, and democratic institutions. Purchase tickets: www.washtenawdems.org/2026dinner *Address provided upon registration. Space is limited, and we expect a full house. We hope to see you there."
+    },
+    {
       "id": "76eabdaf93d4feb4",
       "title": "OCDP Executive Committee Meeting + Officer Elections",
       "county": "Oakland",
@@ -216,6 +233,40 @@
       "source_url": "https://www.oaklandcountydemocrats.org/events",
       "event_url": "https://www.oaklandcountydemocrats.org/events/ocdp-executive-committee-meeting-officer-elections",
       "description": "OFFICIAL NOTICE: OCDP OFFICER ELECTIONS The Oakland County Democratic Party hereby provides official notice that elections for OCDP Officers will take place during the regularly scheduled Executive Committee meeting. Date: Tuesday, December 8, 2026 Time: 7:00 PM Location: OCDP Headquarters 17100 W. 12 Mile Road, Suite 5 Southfield, MI 48076 Pursuant to OCDP Bylaws and Standing Rules, individuals interested in seeking an officer position, whether individually or as part of a slate, must submit a written Declaration of Candidacy no later than Tuesday, December 1, 2026 . Declarations must be submitted to the OCDP Director of Operations at staff@ocdp.org . All candidates must satisfy the membership and eligibility requirements established under OCDP Standing Rules #5 and #6 and applicable Michigan Democratic Party rules. Candidates must submit an OCDP Membership Application before becoming eligible to stand for election or appointment. Officer elections will be conducted by the Oakland County Democratic Party Executive Committee in accordance with applicable party bylaws and election rules. Additional information regarding officer positions, eligibility, and election procedures is available through OCDP's governing documents at www.ocdp.org/bylaws. Newly elected officers will take office January 1, 2027."
+    },
+    {
+      "id": "8caeb203ae2e22aa",
+      "title": "6th District Holiday Party",
+      "county": "Washtenaw",
+      "date": "2026-12-11",
+      "time": "18:00",
+      "end_time": "20:00",
+      "location": "734 Brewing Company 15 E Cross St, Ypsilanti, MI, United States",
+      "city": "Ypsilanti",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Public Event",
+      "category": "civic",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/6th-district-holiday-party/",
+      "description": "December 11, 2026, 6 p.m. – 8 p.m. EST 734 Brewing 15 E Cross St. Ypsilanti, MI 48197 Come celebrate the hard work we put into campaigns and the victories […]"
+    },
+    {
+      "id": "5d7e21ee6707d1ad",
+      "title": "WCDP County Committee Executive Board Election",
+      "county": "Washtenaw",
+      "date": "2026-12-13",
+      "time": "13:00",
+      "end_time": "16:00",
+      "location": "300 West Michigan Ave, Ypsilanti, 48197 300 West Michigan Ave., Ypsilanti, United States",
+      "city": "Ypsilanti",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Party Meeting",
+      "category": "party-meeting",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/wcdp-county-committee-executive-board-election/",
+      "description": "Huron Room at 300 W Michigan Ave, Ypsilanti, MI 48197"
     },
     {
       "id": "37a21a15c081a561",
