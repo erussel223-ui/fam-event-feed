@@ -1,9 +1,9 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-11-30T20:55:23.378697-05:00",
+  "last_updated": "2026-12-01T21:15:59.273380-05:00",
   "timezone": "America/Detroit",
-  "event_count": 13,
+  "event_count": 11,
   "counties_tracked": [
     "Ingham",
     "Wayne",
@@ -13,15 +13,15 @@
   "county_counts": {
     "Ingham": 0,
     "Wayne": 0,
-    "Oakland": 6,
+    "Oakland": 4,
     "Washtenaw": 7
   },
   "category_counts": {
-    "civic": 3,
     "community": 1,
     "volunteer": 3,
     "fundraising": 3,
-    "party-meeting": 3
+    "party-meeting": 3,
+    "civic": 1
   },
   "sources": [
     {
@@ -98,40 +98,6 @@
     }
   ],
   "events": [
-    {
-      "id": "938636af8955285c",
-      "title": "OCDP Holiday Food Drive",
-      "county": "Oakland",
-      "date": "2026-11-30",
-      "time": "11:30",
-      "end_time": "",
-      "location": "",
-      "city": "",
-      "host": "Oakland County Democratic Party",
-      "type": "Public Event",
-      "category": "civic",
-      "source_name": "Oakland County Democratic Party",
-      "source_url": "https://www.oaklandcountydemocrats.org/events",
-      "event_url": "https://www.oaklandcountydemocrats.org/events/ocdp-holiday-food-drive",
-      "description": "From November 30 through December 21, the Oakland County Democratic Party is partnering with Gleaners Community Food Bank to help put food on the table for our neighbors across Southeast Michigan. 📲 Every $1 donated helps Gleaners provide three meals. Give online here 👇 https://fooddrives.gcfb.org/event/2026-oakland-county-democratic-party-holiday-virtual-food-drive/ 🥫 Coming to our Season of Gratitude holiday celebration on December 19? Bring two nonperishable food items for entry. Canned tuna, peanut butter, hearty soups, and oatmeal are among Gleaners’ most-requested items."
-    },
-    {
-      "id": "ac110b9867626aaf",
-      "title": "Membership Monday Happy Hour",
-      "county": "Oakland",
-      "date": "2026-11-30",
-      "time": "17:30",
-      "end_time": "",
-      "location": "",
-      "city": "",
-      "host": "Oakland County Democratic Party",
-      "type": "Public Event",
-      "category": "civic",
-      "source_name": "Oakland County Democratic Party",
-      "source_url": "https://www.oaklandcountydemocrats.org/events",
-      "event_url": "https://www.oaklandcountydemocrats.org/events/membership-monday-happy-hour",
-      "description": "We’ll have the coffee on! Stop by the Oakland County Democratic Party office after work for our first Membership Monday Happy Hour. Catch up with friends from election season or come meet us for the first time. Bring a friend or swing by on your own. We’d love to see you. November 30 is the last day for 2027 Early Bird membership. You can join or renew while you’re here. Everyone is welcome, whether you’re already a member or just curious about OCDP. Monday, November 30, 2026 · 5:30–7:30 p.m. OCDP Headquarters 17100 W. 12 Mile Rd., Suite 5, Southfield, MI 48075 RSVP HERE: https://midems.controlshift.app/events/membership-monday-happy-hour-1"
-    },
     {
       "id": "1e3db2e071d2e596",
       "title": "Expanding Representation in Michigan: Proportional Representation and State Elections @ UM",
