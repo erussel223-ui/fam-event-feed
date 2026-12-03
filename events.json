@@ -1,9 +1,9 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-12-01T21:15:59.273380-05:00",
+  "last_updated": "2026-12-03T02:08:21.080949-05:00",
   "timezone": "America/Detroit",
-  "event_count": 11,
+  "event_count": 10,
   "counties_tracked": [
     "Ingham",
     "Wayne",
@@ -14,10 +14,9 @@
     "Ingham": 0,
     "Wayne": 0,
     "Oakland": 4,
-    "Washtenaw": 7
+    "Washtenaw": 6
   },
   "category_counts": {
-    "community": 1,
     "volunteer": 3,
     "fundraising": 3,
     "party-meeting": 3,
@@ -98,23 +97,6 @@
     }
   ],
   "events": [
-    {
-      "id": "1e3db2e071d2e596",
-      "title": "Expanding Representation in Michigan: Proportional Representation and State Elections @ UM",
-      "county": "Washtenaw",
-      "date": "2026-12-02",
-      "time": "16:30",
-      "end_time": "17:00",
-      "location": "Private Address Ann Arbor, MI, United States",
-      "city": "Ann Arbor",
-      "host": "Washtenaw County Democratic Party Calendar",
-      "type": "Community Event",
-      "category": "community",
-      "source_name": "Washtenaw County Democratic Party",
-      "source_url": "https://www.washtenawdems.org/calendar/list/",
-      "event_url": "https://www.washtenawdems.org/calendar/expanding-representation-in-michigan-proportional-representation-and-state-elections-um/",
-      "description": "Community Event · Hosted by Voters Not Politicians Time Wednesday, December 2 4:30 – 5:30pm EST Location This event's address is private. Sign up for more details. About this event […]"
-    },
     {
       "id": "12ab8e8feb1877b6",
       "title": "De-ICE Thomson Reuters in Ann Arbor, Michigan",
