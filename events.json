@@ -1,9 +1,9 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-12-03T02:08:21.080949-05:00",
+  "last_updated": "2026-12-04T02:52:18.633872-05:00",
   "timezone": "America/Detroit",
-  "event_count": 10,
+  "event_count": 11,
   "counties_tracked": [
     "Ingham",
     "Wayne",
@@ -14,11 +14,11 @@
     "Ingham": 0,
     "Wayne": 0,
     "Oakland": 4,
-    "Washtenaw": 6
+    "Washtenaw": 7
   },
   "category_counts": {
     "volunteer": 3,
-    "fundraising": 3,
+    "fundraising": 4,
     "party-meeting": 3,
     "civic": 1
   },
@@ -115,6 +115,23 @@
       "description": "Visibility Event · Volunteer organized for De-ICE Action Network Time Friday, December 4 3 – 5pm EST Location 6300 Interfirst Dr Ann Arbor, MI 48108 About this event Join GSD […]"
     },
     {
+      "id": "f8bab841e095e801",
+      "title": "Annual Holiday Dinner & 2026 Victory Celebration",
+      "county": "Washtenaw",
+      "date": "2026-12-04",
+      "time": "18:00",
+      "end_time": "20:00",
+      "location": "",
+      "city": "",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Fundraising Event",
+      "category": "fundraising",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/annual-holiday-dinner-2026-victory-celebration/",
+      "description": "Join us for our Annual Holiday Dinner and 2026 Victory Celebration as we kick off the holiday season and celebrate our 2026 Blunami, Friday, December 4th @ UAW Local 898, […]"
+    },
+    {
       "id": "a6d6270cd29675fc",
       "title": "Annual Holiday Dinner & 2026 Victory Celebration",
       "county": "Washtenaw",
@@ -180,7 +197,7 @@
       "source_name": "Oakland County Democratic Party",
       "source_url": "https://www.oaklandcountydemocrats.org/events",
       "event_url": "https://www.oaklandcountydemocrats.org/events/ocdp-executive-committee-meeting-officer-elections",
-      "description": "OFFICIAL NOTICE: OCDP OFFICER ELECTIONS The Oakland County Democratic Party hereby provides official notice that elections for OCDP Officers will take place during the regularly scheduled Executive Committee meeting. Date: Tuesday, December 8, 2026 Time: 7:00 PM Location: OCDP Headquarters 17100 W. 12 Mile Road, Suite 5 Southfield, MI 48076 Pursuant to OCDP Bylaws and Standing Rules, individuals interested in seeking an officer position, whether individually or as part of a slate, must submit a written Declaration of Candidacy no later than Tuesday, December 1, 2026 . Declarations must be submitted to the OCDP Director of Operations at staff@ocdp.org . All candidates must satisfy the membership and eligibility requirements established under OCDP Standing Rules #5 and #6 and applicable Michigan Democratic Party rules. Candidates must submit an OCDP Membership Application before becoming eligible to stand for election or appointment. Officer elections will be conducted by the Oakland County Democratic Party Executive Committee in accordance with applicable party bylaws and election rules. Additional information regarding officer positions, eligibility, and election procedures is available through OCDP's governing documents at www.ocdp.org/bylaws. Newly elected officers will take office January 1, 2027."
+      "description": "OFFICIAL NOTICE: OCDP OFFICER ELECTIONS The Oakland County Democratic Party hereby provides official notice that elections for OCDP Officers will take place during the regularly scheduled Executive Committee meeting. Declared Candidates for OCDP Officer Elections The Oakland County Democratic Party received the following declarations of candidacy for the 2027–2028 officer term. The Executive Committee will elect officers on Tuesday, December 8, 2026, at 7:00 p.m. at OCDP Headquarters, 17100 W. 12 Mile RoadSouthfield, MI 48076. Newly elected officers will take office on January 1, 2027. Unity Slate — Oakland Together + For the People Chair — Christine Greig Statutory Vice Chair — Quinn Wright First Vice Chair — Andy Kozicki Second Vice Chair — Andrea Rosser Third Vice Chair — Bill Price Treasurer — Rakesh Ramakrishnan Recording Secretary — Wynett Guy Corresponding Secretary — Marcie Paul Parliamentarian — Ren Nushaj Candidates for Elected Officer at Large Nathan Fetter Rabaab Khataab Charles Mitchell Grant Ostrander Glenda Stainback Nicole Wells Stallworth Individual Declarations — Slates of One Corresponding Secretary — Valori Nicolai Elected Officer at Large — Nell Hearns Elected Officer at Large — Paulina Johnson All candidates must satisfy the membership and eligibility requirements established under OCDP Standing Rules #5 and #6 and applicable Michigan Democratic Party rules. Candidates must submit an OCDP Membership Application before becoming eligible to stand for election or appointment. Officer elections will be conducted by the Oakland County Democratic Party Executive Committee in accordance with applicable party bylaws and election rules. Additional information regarding officer positions, eligibility, and election procedures is available through OCDP's governing documents at www.ocdp.org/bylaws."
     },
     {
       "id": "8caeb203ae2e22aa",
