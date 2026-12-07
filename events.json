@@ -1,9 +1,9 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-12-06T15:27:10.154607-05:00",
+  "last_updated": "2026-12-07T03:00:32.415763-05:00",
   "timezone": "America/Detroit",
-  "event_count": 10,
+  "event_count": 8,
   "counties_tracked": [
     "Ingham",
     "Wayne",
@@ -14,10 +14,9 @@
     "Ingham": 0,
     "Wayne": 0,
     "Oakland": 4,
-    "Washtenaw": 6
+    "Washtenaw": 4
   },
   "category_counts": {
-    "fundraising": 2,
     "party-meeting": 3,
     "civic": 1,
     "volunteer": 3,
@@ -98,40 +97,6 @@
     }
   ],
   "events": [
-    {
-      "id": "696e5e6cf7cb87f4",
-      "title": "2nd Annual John D. Dingell Fundraising Dinner",
-      "county": "Washtenaw",
-      "date": "2026-12-06",
-      "time": "17:00",
-      "end_time": "20:00",
-      "location": "Provided with confirmation",
-      "city": "",
-      "host": "Washtenaw County Democratic Party Calendar",
-      "type": "Fundraising Event",
-      "category": "fundraising",
-      "source_name": "Washtenaw County Democratic Party",
-      "source_url": "https://www.washtenawdems.org/calendar/list/",
-      "event_url": "https://www.washtenawdems.org/calendar/2nd-annual-john-d-dingell-fundraising-dinner/",
-      "description": "WCDP Annual Dinner! Sun, December 6, 5-8pm, 2nd Annual John D. Dingell Fundraising Dinner At this dangerous time in our nation’s history, we have never needed each other more. […]"
-    },
-    {
-      "id": "f69c87baf4d939ef",
-      "title": "Second Annual John D. Dingell Dinner Sunday December 6, 2026",
-      "county": "Washtenaw",
-      "date": "2026-12-06",
-      "time": "5:00 PM",
-      "end_time": "8:00 PM",
-      "location": "Ann Arbor | MI | 48105",
-      "city": "Ann Arbor",
-      "host": "Michigan Democratic Party",
-      "type": "Fundraising Event",
-      "category": "fundraising",
-      "source_name": "Michigan Democratic Party",
-      "source_url": "https://midems.controlshift.app/calendars/mi-statewide",
-      "event_url": "https://midems.controlshift.app/events/second-annual-john-d-dingell-dinner-sunday-december-6-2026",
-      "description": "The John D. Dingell dinner is our biggest fundraiser, and your support matters! We’re hosting our 2nd Annual John D. Dingell Dinner on Sunday, December 6, and our featured speaker is Maryland Governor Wes Moore. You may know him from his book, The Other Wes Moore. He’s a Rhodes Scholar, a combat veteran, and Maryland’s first Black governor, and people are talking about him as a possible presidential contender in 2028. Congresswoman Debbie Dingell and our state party chair, Curtis Hertel, will be speaking too. There will be a paid pre-dinner reception with Governor Moore from 5 – 6 pm. Dinner will be from 6 – 8 pm, vegan meals are available on request. We hope you will join us as a guest or a sponsor to build the resources to keep winning and pursue our shared commitment to protecting voting rights, civil rights, and democratic institutions. Purchase tickets: www.washtenawdems.org/2026dinner *Address provided upon registration. Space is limited, and we expect a full house. We hope to see you there."
-    },
     {
       "id": "76eabdaf93d4feb4",
       "title": "OCDP Executive Committee Meeting + Officer Elections",
