@@ -1,7 +1,7 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-12-08T13:15:30.669117-05:00",
+  "last_updated": "2026-12-09T06:13:06.199988-05:00",
   "timezone": "America/Detroit",
   "event_count": 8,
   "counties_tracked": [
@@ -13,13 +13,14 @@
   "county_counts": {
     "Ingham": 0,
     "Wayne": 0,
-    "Oakland": 4,
-    "Washtenaw": 4
+    "Oakland": 3,
+    "Washtenaw": 5
   },
   "category_counts": {
-    "party-meeting": 3,
-    "civic": 1,
-    "volunteer": 3,
+    "civic": 2,
+    "town-hall": 1,
+    "party-meeting": 2,
+    "volunteer": 2,
     "training": 1
   },
   "sources": [
@@ -98,21 +99,21 @@
   ],
   "events": [
     {
-      "id": "76eabdaf93d4feb4",
-      "title": "OCDP Executive Committee Meeting + Officer Elections",
-      "county": "Oakland",
-      "date": "2026-12-08",
-      "time": "19:00",
-      "end_time": "",
-      "location": "",
-      "city": "",
-      "host": "Oakland County Democratic Party",
-      "type": "Party Meeting",
-      "category": "party-meeting",
-      "source_name": "Oakland County Democratic Party",
-      "source_url": "https://www.oaklandcountydemocrats.org/events",
-      "event_url": "https://www.oaklandcountydemocrats.org/events/ocdp-executive-committee-meeting-officer-elections",
-      "description": "OFFICIAL NOTICE: OCDP OFFICER ELECTIONS The Oakland County Democratic Party hereby provides official notice that elections for OCDP Officers will take place during the regularly scheduled Executive Committee meeting. Declared Candidates for OCDP Officer Elections The Oakland County Democratic Party received the following declarations of candidacy for the 2027–2028 officer term. The Executive Committee will elect officers on Tuesday, December 8, 2026, at 7:00 p.m. at OCDP Headquarters, 17100 W. 12 Mile RoadSouthfield, MI 48076. Newly elected officers will take office on January 1, 2027. Unity Slate — Oakland Together + For the People Chair — Christine Greig Statutory Vice Chair — Quinn Wright First Vice Chair — Andy Kozicki Second Vice Chair — Andrea Rosser Third Vice Chair — Bill Price Treasurer — Rakesh Ramakrishnan Recording Secretary — Wynett Guy Corresponding Secretary — Marcie Paul Parliamentarian — Ren Nushaj Candidates for Elected Officer at Large Nathan Fetter Rabaab Khataab Charles Mitchell Grant Ostrander Glenda Stainback Nicole Wells Stallworth Individual Declarations — Slates of One Elected Officer at Large — Nell Hearns Elected Officer at Large — Paulina Johnson All candidates must satisfy the membership and eligibility requirements established under OCDP Standing Rules #5 and #6 and applicable Michigan Democratic Party rules. Candidates must submit an OCDP Membership Application before becoming eligible to stand for election or appointment. Officer elections will be conducted by the Oakland County Democratic Party Executive Committee in accordance with applicable party bylaws and election rules. Additional information regarding officer positions, eligibility, and election procedures is available through OCDP's governing documents at www.ocdp.org/bylaws."
+      "id": "b29678e6e3ebc1be",
+      "title": "Community Conversation with State Senator Sue Shink",
+      "county": "Washtenaw",
+      "date": "2026-12-10",
+      "time": "18:00",
+      "end_time": "19:00",
+      "location": "Scio Township Hall 827 N Zeeb Rd, Ann Arbor, MI, United States",
+      "city": "Ann Arbor",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Public Event",
+      "category": "civic",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/community-conversation-with-state-senator-sue-shink/",
+      "description": "Thurs, December 10, 6:00pm - 7:00pm Scio Township Hall, 827 N. Zeeb Rd., Ann Arbor, MI 48103"
     },
     {
       "id": "8caeb203ae2e22aa",
@@ -130,6 +131,23 @@
       "source_url": "https://www.washtenawdems.org/calendar/list/",
       "event_url": "https://www.washtenawdems.org/calendar/6th-district-holiday-party/",
       "description": "December 11, 2026, 6 p.m. – 8 p.m. EST 734 Brewing 15 E Cross St. Ypsilanti, MI 48197 Come celebrate the hard work we put into campaigns and the victories […]"
+    },
+    {
+      "id": "444c1512bb13a28c",
+      "title": "End of Term TownHall with State Representative Carrie Rheingans",
+      "county": "Washtenaw",
+      "date": "2026-12-12",
+      "time": "14:00",
+      "end_time": "15:30",
+      "location": "Ann Arbor District Library - Westgate Branch 2503 Jackson Ave, Ann Arbor, MI, United States",
+      "city": "Ann Arbor",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Town Hall",
+      "category": "town-hall",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/end-of-term-townhall-with-state-representative-carrie-rheingans/",
+      "description": "Sat, December 12, 2:00pm - 3:30pm Westgate Library - 2503 Jackson Ave, Ann Arbor"
     },
     {
       "id": "5d7e21ee6707d1ad",
@@ -215,23 +233,6 @@
       "source_url": "https://www.washtenawdems.org/calendar/list/",
       "event_url": "https://www.washtenawdems.org/calendar/csc-foia-workshop-ann-arbor-library-pittsfield-branch/",
       "description": "Workshop · Hosted by Coalition to Shut the Camps Time Saturday, January 9, 2027 12 – 2pm EST Location Ann Arbor Library - Pittsfield Branch 2359 Oak Valley Dr Ann […]"
-    },
-    {
-      "id": "15fab095e80940d0",
-      "title": "What’s Happening in the State Legislature? Washtenaw Volunteer Huddle",
-      "county": "Washtenaw",
-      "date": "2027-01-25",
-      "time": "18:30",
-      "end_time": "20:00",
-      "location": "Private Address Ann Arbor, MI, United States",
-      "city": "Ann Arbor",
-      "host": "Washtenaw County Democratic Party Calendar",
-      "type": "Volunteer",
-      "category": "volunteer",
-      "source_name": "Washtenaw County Democratic Party",
-      "source_url": "https://www.washtenawdems.org/calendar/list/",
-      "event_url": "https://www.washtenawdems.org/calendar/whats-happening-in-the-state-legislature-washtenaw-volunteer-huddle/",
-      "description": "Meeting · Hosted by Michigan LCV Time Monday, January 25, 2027 6:30 – 8pm EST Location This event's address is private. Sign up for more details. About this event Join […]"
     }
   ]
 }
