@@ -1,7 +1,7 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-12-09T21:57:15.467649-05:00",
+  "last_updated": "2026-12-10T17:33:27.119960-05:00",
   "timezone": "America/Detroit",
   "event_count": 8,
   "counties_tracked": [
@@ -17,11 +17,10 @@
     "Washtenaw": 5
   },
   "category_counts": {
-    "civic": 2,
+    "civic": 3,
     "town-hall": 1,
     "party-meeting": 2,
-    "volunteer": 2,
-    "training": 1
+    "volunteer": 2
   },
   "sources": [
     {
@@ -133,6 +132,23 @@
       "description": "December 11, 2026, 6 p.m. – 8 p.m. EST 734 Brewing 15 E Cross St. Ypsilanti, MI 48197 Come celebrate the hard work we put into campaigns and the victories […]"
     },
     {
+      "id": "912dde4d3e36dde1",
+      "title": "De-Ice Thomson Reuter",
+      "county": "Washtenaw",
+      "date": "2026-12-12",
+      "time": "11:00",
+      "end_time": "12:30",
+      "location": "Jackson and Maple 2333 Jackson Road, Ann Arbor, United States",
+      "city": "Ann Arbor",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Public Event",
+      "category": "civic",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/de-ice-thomson-reuter/",
+      "description": "Join GSD Posse, Washtenaw Indivisible and A2Resist in calling on Thomson Reuters to De-ICE ! Thomson Reuters sells ICE access to CLEAR, its personal-records database of addresses, phone numbers, vehicles […]"
+    },
+    {
       "id": "444c1512bb13a28c",
       "title": "End of Term TownHall with State Representative Carrie Rheingans",
       "county": "Washtenaw",
@@ -216,23 +232,6 @@
       "source_url": "https://midems.controlshift.app/calendars/mi-statewide",
       "event_url": "https://midems.controlshift.app/events/a-season-of-gratitude-ocdp-s-2026-holiday-party",
       "description": "Join the Oakland County Democratic Party for A Season of Gratitude, our 2026 holiday party, on Saturday, December 19, at 1:00 p.m. in Southfield. We’re getting together to thank the volunteers who knocked doors, the club leaders who brought neighbors together, and everyone who gave their time this year. We’ll also raise a glass to former Congresswoman Brenda L. Lawrence in appreciation of her leadership as OCDP Chair. The celebration is free and open to everyone. Whether you spent election season with us or you’re joining us for the first time, we’d love to see you. Bring a friend and RSVP below so we can plan for you!"
-    },
-    {
-      "id": "639f4236c5830dfd",
-      "title": "CSC FOIA Workshop – Ann Arbor Library -Pittsfield Branch",
-      "county": "Washtenaw",
-      "date": "2027-01-09",
-      "time": "12:00",
-      "end_time": "14:00",
-      "location": "Ann Arbor District Library - Pittsfield Branch 2359 Oak Valley Dr., Ann Arbor, MI, United States",
-      "city": "Ann Arbor",
-      "host": "Washtenaw County Democratic Party Calendar",
-      "type": "Training / Workshop",
-      "category": "training",
-      "source_name": "Washtenaw County Democratic Party",
-      "source_url": "https://www.washtenawdems.org/calendar/list/",
-      "event_url": "https://www.washtenawdems.org/calendar/csc-foia-workshop-ann-arbor-library-pittsfield-branch/",
-      "description": "Workshop · Hosted by Coalition to Shut the Camps Time Saturday, January 9, 2027 12 – 2pm EST Location Ann Arbor Library - Pittsfield Branch 2359 Oak Valley Dr Ann […]"
     }
   ]
 }
