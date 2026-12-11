@@ -1,7 +1,7 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-12-10T17:33:27.119960-05:00",
+  "last_updated": "2026-12-11T09:58:30.222321-05:00",
   "timezone": "America/Detroit",
   "event_count": 8,
   "counties_tracked": [
@@ -17,10 +17,11 @@
     "Washtenaw": 5
   },
   "category_counts": {
-    "civic": 3,
+    "civic": 2,
     "town-hall": 1,
     "party-meeting": 2,
-    "volunteer": 2
+    "volunteer": 2,
+    "training": 1
   },
   "sources": [
     {
@@ -97,23 +98,6 @@
     }
   ],
   "events": [
-    {
-      "id": "b29678e6e3ebc1be",
-      "title": "Community Conversation with State Senator Sue Shink",
-      "county": "Washtenaw",
-      "date": "2026-12-10",
-      "time": "18:00",
-      "end_time": "19:00",
-      "location": "Scio Township Hall 827 N Zeeb Rd, Ann Arbor, MI, United States",
-      "city": "Ann Arbor",
-      "host": "Washtenaw County Democratic Party Calendar",
-      "type": "Public Event",
-      "category": "civic",
-      "source_name": "Washtenaw County Democratic Party",
-      "source_url": "https://www.washtenawdems.org/calendar/list/",
-      "event_url": "https://www.washtenawdems.org/calendar/community-conversation-with-state-senator-sue-shink/",
-      "description": "Thurs, December 10, 6:00pm - 7:00pm Scio Township Hall, 827 N. Zeeb Rd., Ann Arbor, MI 48103"
-    },
     {
       "id": "8caeb203ae2e22aa",
       "title": "6th District Holiday Party",
@@ -232,6 +216,23 @@
       "source_url": "https://midems.controlshift.app/calendars/mi-statewide",
       "event_url": "https://midems.controlshift.app/events/a-season-of-gratitude-ocdp-s-2026-holiday-party",
       "description": "Join the Oakland County Democratic Party for A Season of Gratitude, our 2026 holiday party, on Saturday, December 19, at 1:00 p.m. in Southfield. We’re getting together to thank the volunteers who knocked doors, the club leaders who brought neighbors together, and everyone who gave their time this year. We’ll also raise a glass to former Congresswoman Brenda L. Lawrence in appreciation of her leadership as OCDP Chair. The celebration is free and open to everyone. Whether you spent election season with us or you’re joining us for the first time, we’d love to see you. Bring a friend and RSVP below so we can plan for you!"
+    },
+    {
+      "id": "639f4236c5830dfd",
+      "title": "CSC FOIA Workshop – Ann Arbor Library -Pittsfield Branch",
+      "county": "Washtenaw",
+      "date": "2027-01-09",
+      "time": "12:00",
+      "end_time": "14:00",
+      "location": "Ann Arbor District Library - Pittsfield Branch 2359 Oak Valley Dr., Ann Arbor, MI, United States",
+      "city": "Ann Arbor",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Training / Workshop",
+      "category": "training",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/csc-foia-workshop-ann-arbor-library-pittsfield-branch/",
+      "description": "Workshop · Hosted by Coalition to Shut the Camps Time Saturday, January 9, 2027 12 – 2pm EST Location Ann Arbor Library - Pittsfield Branch 2359 Oak Valley Dr Ann […]"
     }
   ]
 }
