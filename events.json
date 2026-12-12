@@ -1,7 +1,7 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-12-11T09:58:30.222321-05:00",
+  "last_updated": "2026-12-12T04:29:07.331180-05:00",
   "timezone": "America/Detroit",
   "event_count": 8,
   "counties_tracked": [
@@ -17,10 +17,10 @@
     "Washtenaw": 5
   },
   "category_counts": {
-    "civic": 2,
+    "civic": 1,
     "town-hall": 1,
     "party-meeting": 2,
-    "volunteer": 2,
+    "volunteer": 3,
     "training": 1
   },
   "sources": [
@@ -98,23 +98,6 @@
     }
   ],
   "events": [
-    {
-      "id": "8caeb203ae2e22aa",
-      "title": "6th District Holiday Party",
-      "county": "Washtenaw",
-      "date": "2026-12-11",
-      "time": "18:00",
-      "end_time": "20:00",
-      "location": "734 Brewing Company 15 E Cross St, Ypsilanti, MI, United States",
-      "city": "Ypsilanti",
-      "host": "Washtenaw County Democratic Party Calendar",
-      "type": "Public Event",
-      "category": "civic",
-      "source_name": "Washtenaw County Democratic Party",
-      "source_url": "https://www.washtenawdems.org/calendar/list/",
-      "event_url": "https://www.washtenawdems.org/calendar/6th-district-holiday-party/",
-      "description": "December 11, 2026, 6 p.m. – 8 p.m. EST 734 Brewing 15 E Cross St. Ypsilanti, MI 48197 Come celebrate the hard work we put into campaigns and the victories […]"
-    },
     {
       "id": "912dde4d3e36dde1",
       "title": "De-Ice Thomson Reuter",
@@ -233,6 +216,23 @@
       "source_url": "https://www.washtenawdems.org/calendar/list/",
       "event_url": "https://www.washtenawdems.org/calendar/csc-foia-workshop-ann-arbor-library-pittsfield-branch/",
       "description": "Workshop · Hosted by Coalition to Shut the Camps Time Saturday, January 9, 2027 12 – 2pm EST Location Ann Arbor Library - Pittsfield Branch 2359 Oak Valley Dr Ann […]"
+    },
+    {
+      "id": "15fab095e80940d0",
+      "title": "What’s Happening in the State Legislature? Washtenaw Volunteer Huddle",
+      "county": "Washtenaw",
+      "date": "2027-01-25",
+      "time": "18:30",
+      "end_time": "20:00",
+      "location": "Private Address Ann Arbor, MI, United States",
+      "city": "Ann Arbor",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Volunteer",
+      "category": "volunteer",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/whats-happening-in-the-state-legislature-washtenaw-volunteer-huddle/",
+      "description": "Meeting · Hosted by Michigan LCV Time Monday, January 25, 2027 6:30 – 8pm EST Location This event's address is private. Sign up for more details. About this event Join […]"
     }
   ]
 }
