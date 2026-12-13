@@ -1,9 +1,9 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-12-12T23:20:43.877602-05:00",
+  "last_updated": "2026-12-13T16:26:38.725944-05:00",
   "timezone": "America/Detroit",
-  "event_count": 6,
+  "event_count": 5,
   "counties_tracked": [
     "Ingham",
     "Wayne",
@@ -14,10 +14,10 @@
     "Ingham": 0,
     "Wayne": 0,
     "Oakland": 3,
-    "Washtenaw": 3
+    "Washtenaw": 2
   },
   "category_counts": {
-    "party-meeting": 2,
+    "party-meeting": 1,
     "volunteer": 3,
     "training": 1
   },
@@ -96,23 +96,6 @@
     }
   ],
   "events": [
-    {
-      "id": "5d7e21ee6707d1ad",
-      "title": "WCDP County Committee Executive Board Election",
-      "county": "Washtenaw",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "end_time": "16:00",
-      "location": "300 West Michigan Ave, Ypsilanti, 48197 300 West Michigan Ave., Ypsilanti, United States",
-      "city": "Ypsilanti",
-      "host": "Washtenaw County Democratic Party Calendar",
-      "type": "Party Meeting",
-      "category": "party-meeting",
-      "source_name": "Washtenaw County Democratic Party",
-      "source_url": "https://www.washtenawdems.org/calendar/list/",
-      "event_url": "https://www.washtenawdems.org/calendar/wcdp-county-committee-executive-board-election/",
-      "description": "Huron Room at 300 W Michigan Ave, Ypsilanti, MI 48197"
-    },
     {
       "id": "37a21a15c081a561",
       "title": "December Membership Meeting",
