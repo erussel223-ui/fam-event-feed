@@ -1,9 +1,9 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-12-12T04:29:07.331180-05:00",
+  "last_updated": "2026-12-12T23:20:43.877602-05:00",
   "timezone": "America/Detroit",
-  "event_count": 8,
+  "event_count": 6,
   "counties_tracked": [
     "Ingham",
     "Wayne",
@@ -14,11 +14,9 @@
     "Ingham": 0,
     "Wayne": 0,
     "Oakland": 3,
-    "Washtenaw": 5
+    "Washtenaw": 3
   },
   "category_counts": {
-    "civic": 1,
-    "town-hall": 1,
     "party-meeting": 2,
     "volunteer": 3,
     "training": 1
@@ -98,40 +96,6 @@
     }
   ],
   "events": [
-    {
-      "id": "912dde4d3e36dde1",
-      "title": "De-Ice Thomson Reuter",
-      "county": "Washtenaw",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "end_time": "12:30",
-      "location": "Jackson and Maple 2333 Jackson Road, Ann Arbor, United States",
-      "city": "Ann Arbor",
-      "host": "Washtenaw County Democratic Party Calendar",
-      "type": "Public Event",
-      "category": "civic",
-      "source_name": "Washtenaw County Democratic Party",
-      "source_url": "https://www.washtenawdems.org/calendar/list/",
-      "event_url": "https://www.washtenawdems.org/calendar/de-ice-thomson-reuter/",
-      "description": "Join GSD Posse, Washtenaw Indivisible and A2Resist in calling on Thomson Reuters to De-ICE ! Thomson Reuters sells ICE access to CLEAR, its personal-records database of addresses, phone numbers, vehicles […]"
-    },
-    {
-      "id": "444c1512bb13a28c",
-      "title": "End of Term TownHall with State Representative Carrie Rheingans",
-      "county": "Washtenaw",
-      "date": "2026-12-12",
-      "time": "14:00",
-      "end_time": "15:30",
-      "location": "Ann Arbor District Library - Westgate Branch 2503 Jackson Ave, Ann Arbor, MI, United States",
-      "city": "Ann Arbor",
-      "host": "Washtenaw County Democratic Party Calendar",
-      "type": "Town Hall",
-      "category": "town-hall",
-      "source_name": "Washtenaw County Democratic Party",
-      "source_url": "https://www.washtenawdems.org/calendar/list/",
-      "event_url": "https://www.washtenawdems.org/calendar/end-of-term-townhall-with-state-representative-carrie-rheingans/",
-      "description": "Sat, December 12, 2:00pm - 3:30pm Westgate Library - 2503 Jackson Ave, Ann Arbor"
-    },
     {
       "id": "5d7e21ee6707d1ad",
       "title": "WCDP County Committee Executive Board Election",
