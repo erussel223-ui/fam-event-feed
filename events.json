@@ -1,9 +1,9 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-12-17T07:56:56.846596-05:00",
+  "last_updated": "2026-12-17T17:00:12.016879-05:00",
   "timezone": "America/Detroit",
-  "event_count": 2,
+  "event_count": 4,
   "counties_tracked": [
     "Ingham",
     "Wayne",
@@ -14,10 +14,11 @@
     "Ingham": 0,
     "Wayne": 0,
     "Oakland": 2,
-    "Washtenaw": 0
+    "Washtenaw": 2
   },
   "category_counts": {
-    "volunteer": 2
+    "volunteer": 3,
+    "training": 1
   },
   "sources": [
     {
@@ -127,6 +128,40 @@
       "source_url": "https://midems.controlshift.app/calendars/mi-statewide",
       "event_url": "https://midems.controlshift.app/events/a-season-of-gratitude-ocdp-s-2026-holiday-party",
       "description": "Join the Oakland County Democratic Party for A Season of Gratitude, our 2026 holiday party, on Saturday, December 19, at 1:00 p.m. in Southfield. We’re getting together to thank the volunteers who knocked doors, the club leaders who brought neighbors together, and everyone who gave their time this year. We’ll also raise a glass to former Congresswoman Brenda L. Lawrence in appreciation of her leadership as OCDP Chair. The celebration is free and open to everyone. Whether you spent election season with us or you’re joining us for the first time, we’d love to see you. Bring a friend and RSVP below so we can plan for you!"
+    },
+    {
+      "id": "639f4236c5830dfd",
+      "title": "CSC FOIA Workshop – Ann Arbor Library -Pittsfield Branch",
+      "county": "Washtenaw",
+      "date": "2027-01-09",
+      "time": "12:00",
+      "end_time": "14:00",
+      "location": "Ann Arbor District Library - Pittsfield Branch 2359 Oak Valley Dr., Ann Arbor, MI, United States",
+      "city": "Ann Arbor",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Training / Workshop",
+      "category": "training",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/csc-foia-workshop-ann-arbor-library-pittsfield-branch/",
+      "description": "Workshop · Hosted by Coalition to Shut the Camps Time Saturday, January 9, 2027 12 – 2pm EST Location Ann Arbor Library - Pittsfield Branch 2359 Oak Valley Dr Ann […]"
+    },
+    {
+      "id": "15fab095e80940d0",
+      "title": "What’s Happening in the State Legislature? Washtenaw Volunteer Huddle",
+      "county": "Washtenaw",
+      "date": "2027-01-25",
+      "time": "18:30",
+      "end_time": "20:00",
+      "location": "Private Address Ann Arbor, MI, United States",
+      "city": "Ann Arbor",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Volunteer",
+      "category": "volunteer",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/whats-happening-in-the-state-legislature-washtenaw-volunteer-huddle/",
+      "description": "Meeting · Hosted by Michigan LCV Time Monday, January 25, 2027 6:30 – 8pm EST Location This event's address is private. Sign up for more details. About this event Join […]"
     }
   ]
 }
