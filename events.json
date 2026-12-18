@@ -1,9 +1,9 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-12-17T17:00:12.016879-05:00",
+  "last_updated": "2026-12-18T00:15:37.317725-05:00",
   "timezone": "America/Detroit",
-  "event_count": 4,
+  "event_count": 7,
   "counties_tracked": [
     "Ingham",
     "Wayne",
@@ -14,10 +14,12 @@
     "Ingham": 0,
     "Wayne": 0,
     "Oakland": 2,
-    "Washtenaw": 2
+    "Washtenaw": 5
   },
   "category_counts": {
+    "civic": 1,
     "volunteer": 3,
+    "party-meeting": 2,
     "training": 1
   },
   "sources": [
@@ -96,6 +98,23 @@
   ],
   "events": [
     {
+      "id": "4abc112645881cd7",
+      "title": "Coffee Hour with State Representative Morgan Foreman",
+      "county": "Washtenaw",
+      "date": "2026-12-19",
+      "time": "10:00",
+      "end_time": "11:00",
+      "location": "",
+      "city": "",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Public Event",
+      "category": "civic",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/coffee-hour-with-state-representative-morgan-foreman/",
+      "description": "Coffee Hour with State Representative Morgan Foreman Sat, December 19, 10:00am - 11:00m 7025 E. Michigan Ave., Saline"
+    },
+    {
       "id": "0af7fa7f8e9c5a6e",
       "title": "A Season of Gratitude Holiday Party",
       "county": "Oakland",
@@ -130,6 +149,23 @@
       "description": "Join the Oakland County Democratic Party for A Season of Gratitude, our 2026 holiday party, on Saturday, December 19, at 1:00 p.m. in Southfield. We’re getting together to thank the volunteers who knocked doors, the club leaders who brought neighbors together, and everyone who gave their time this year. We’ll also raise a glass to former Congresswoman Brenda L. Lawrence in appreciation of her leadership as OCDP Chair. The celebration is free and open to everyone. Whether you spent election season with us or you’re joining us for the first time, we’d love to see you. Bring a friend and RSVP below so we can plan for you!"
     },
     {
+      "id": "5d661f2c4ac671e0",
+      "title": "WCDP Monthly Meeting – January 9th",
+      "county": "Washtenaw",
+      "date": "2027-01-09",
+      "time": "09:15",
+      "end_time": "12:00",
+      "location": "300 West Michigan Ave 300 West Michigan Ave, Ypsilanti, MI, United States",
+      "city": "Ypsilanti",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Party Meeting",
+      "category": "party-meeting",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/video-added-wcdp-monthly-meeting-january-3rd/",
+      "description": "WCDP Monthly Meeting - January Sat Jan 9, 9:15 – 12:00 pm; Huron Room, 300 West Michigan Ave, Ypsilanti 48197 9:15 Meet and Greet 9:45 Mary Hall-Thiam, A2 Dems Chair […]"
+    },
+    {
       "id": "639f4236c5830dfd",
       "title": "CSC FOIA Workshop – Ann Arbor Library -Pittsfield Branch",
       "county": "Washtenaw",
@@ -162,6 +198,23 @@
       "source_url": "https://www.washtenawdems.org/calendar/list/",
       "event_url": "https://www.washtenawdems.org/calendar/whats-happening-in-the-state-legislature-washtenaw-volunteer-huddle/",
       "description": "Meeting · Hosted by Michigan LCV Time Monday, January 25, 2027 6:30 – 8pm EST Location This event's address is private. Sign up for more details. About this event Join […]"
+    },
+    {
+      "id": "7cef10663205cbec",
+      "title": "WCDP County Committee – Quarterly Meeting",
+      "county": "Washtenaw",
+      "date": "2027-03-10",
+      "time": "19:00",
+      "end_time": "20:30",
+      "location": "",
+      "city": "",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Party Meeting",
+      "category": "party-meeting",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/wcdp-county-committee-quarterly-meeting-2-2/2027-03-10/",
+      "description": "Regular quarterly county committee meetings, please add these dates to your calendars: In 2027: March 10 June 9 September 8 December 8 In 2028: March 8 June 14 September 13 December […]"
     }
   ]
 }
