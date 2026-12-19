@@ -1,9 +1,9 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-12-19T11:59:02.198582-05:00",
+  "last_updated": "2026-12-19T16:13:25.257982-05:00",
   "timezone": "America/Detroit",
-  "event_count": 7,
+  "event_count": 6,
   "counties_tracked": [
     "Ingham",
     "Wayne",
@@ -13,12 +13,12 @@
   "county_counts": {
     "Ingham": 0,
     "Wayne": 0,
-    "Oakland": 2,
+    "Oakland": 1,
     "Washtenaw": 5
   },
   "category_counts": {
     "civic": 2,
-    "volunteer": 3,
+    "volunteer": 2,
     "party-meeting": 1,
     "training": 1
   },
@@ -130,23 +130,6 @@
       "source_url": "https://www.oaklandcountydemocrats.org/events",
       "event_url": "https://www.oaklandcountydemocrats.org/events/a-season-of-gratitude-holiday-party",
       "description": "As we close out an incredible 2026, it's time to come together to celebrate our victories, recognize the hard work of our members and volunteers, and enjoy some holiday cheer! A Season of Gratitude Saturday, December 19, 2026 1:00–4:00 PM Southfield, MI From the campaign trail to Election Day, our Democratic family has accomplished so much this year, and we couldn't have done it without YOU! Join us for an afternoon of fellowship, celebration, and appreciation as we reflect on all we've achieved together. This celebration is FREE and open to our OCDP community! Space will be limited, and advance registration will be required. Official invitation and RSVP details coming soon!"
-    },
-    {
-      "id": "612ec9804ea6a36b",
-      "title": "A Season of Gratitude | OCDP’s 2026 Holiday Party",
-      "county": "Oakland",
-      "date": "2026-12-19",
-      "time": "1:00 PM",
-      "end_time": "4:00 PM",
-      "location": "Southfield | MI | 48075",
-      "city": "Southfield",
-      "host": "Michigan Democratic Party",
-      "type": "Volunteer",
-      "category": "volunteer",
-      "source_name": "Michigan Democratic Party",
-      "source_url": "https://midems.controlshift.app/calendars/mi-statewide",
-      "event_url": "https://midems.controlshift.app/events/a-season-of-gratitude-ocdp-s-2026-holiday-party",
-      "description": "Join the Oakland County Democratic Party for A Season of Gratitude, our 2026 holiday party, on Saturday, December 19, at 1:00 p.m. in Southfield. We’re getting together to thank the volunteers who knocked doors, the club leaders who brought neighbors together, and everyone who gave their time this year. We’ll also raise a glass to former Congresswoman Brenda L. Lawrence in appreciation of her leadership as OCDP Chair. The celebration is free and open to everyone. Whether you spent election season with us or you’re joining us for the first time, we’d love to see you. Bring a friend and RSVP below so we can plan for you!"
     },
     {
       "id": "5d661f2c4ac671e0",
