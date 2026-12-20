@@ -1,9 +1,9 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-12-19T23:54:20.766942-05:00",
+  "last_updated": "2026-12-20T07:06:40.781660-05:00",
   "timezone": "America/Detroit",
-  "event_count": 6,
+  "event_count": 4,
   "counties_tracked": [
     "Ingham",
     "Wayne",
@@ -13,14 +13,14 @@
   "county_counts": {
     "Ingham": 0,
     "Wayne": 0,
-    "Oakland": 1,
-    "Washtenaw": 5
+    "Oakland": 0,
+    "Washtenaw": 4
   },
   "category_counts": {
-    "civic": 2,
-    "volunteer": 2,
     "party-meeting": 1,
-    "training": 1
+    "training": 1,
+    "civic": 1,
+    "volunteer": 1
   },
   "sources": [
     {
@@ -97,40 +97,6 @@
     }
   ],
   "events": [
-    {
-      "id": "4abc112645881cd7",
-      "title": "Coffee Hour with State Representative Morgan Foreman",
-      "county": "Washtenaw",
-      "date": "2026-12-19",
-      "time": "10:00",
-      "end_time": "11:00",
-      "location": "",
-      "city": "",
-      "host": "Washtenaw County Democratic Party Calendar",
-      "type": "Public Event",
-      "category": "civic",
-      "source_name": "Washtenaw County Democratic Party",
-      "source_url": "https://www.washtenawdems.org/calendar/list/",
-      "event_url": "https://www.washtenawdems.org/calendar/coffee-hour-with-state-representative-morgan-foreman/",
-      "description": "Coffee Hour with State Representative Morgan Foreman Sat, December 19, 10:00am - 11:00m 7025 E. Michigan Ave., Saline"
-    },
-    {
-      "id": "0af7fa7f8e9c5a6e",
-      "title": "A Season of Gratitude Holiday Party",
-      "county": "Oakland",
-      "date": "2026-12-19",
-      "time": "13:00",
-      "end_time": "",
-      "location": "",
-      "city": "",
-      "host": "Oakland County Democratic Party",
-      "type": "Volunteer",
-      "category": "volunteer",
-      "source_name": "Oakland County Democratic Party",
-      "source_url": "https://www.oaklandcountydemocrats.org/events",
-      "event_url": "https://www.oaklandcountydemocrats.org/events/a-season-of-gratitude-holiday-party",
-      "description": "As we close out an incredible 2026, it's time to come together to celebrate our victories, recognize the hard work of our members and volunteers, and enjoy some holiday cheer! A Season of Gratitude Saturday, December 19, 2026 1:00–4:00 PM Southfield, MI From the campaign trail to Election Day, our Democratic family has accomplished so much this year, and we couldn't have done it without YOU! Join us for an afternoon of fellowship, celebration, and appreciation as we reflect on all we've achieved together. This celebration is FREE and open to our OCDP community! Space will be limited, and advance registration will be required. Official invitation and RSVP details coming soon!"
-    },
     {
       "id": "5d661f2c4ac671e0",
       "title": "WCDP Monthly Meeting – January 9th",
