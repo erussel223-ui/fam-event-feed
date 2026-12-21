@@ -1,9 +1,9 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-12-21T00:31:12.624785-05:00",
+  "last_updated": "2026-12-21T10:05:51.661021-05:00",
   "timezone": "America/Detroit",
-  "event_count": 4,
+  "event_count": 5,
   "counties_tracked": [
     "Ingham",
     "Wayne",
@@ -14,10 +14,10 @@
     "Ingham": 0,
     "Wayne": 0,
     "Oakland": 0,
-    "Washtenaw": 4
+    "Washtenaw": 5
   },
   "category_counts": {
-    "party-meeting": 1,
+    "party-meeting": 2,
     "training": 1,
     "civic": 1,
     "volunteer": 1
@@ -164,6 +164,23 @@
       "source_url": "https://www.washtenawdems.org/calendar/list/",
       "event_url": "https://www.washtenawdems.org/calendar/whats-happening-in-the-state-legislature-washtenaw-volunteer-huddle/",
       "description": "Meeting · Hosted by Michigan LCV Time Monday, January 25, 2027 6:30 – 8pm EST Location This event's address is private. Sign up for more details. About this event Join […]"
+    },
+    {
+      "id": "7cef10663205cbec",
+      "title": "WCDP County Committee – Quarterly Meeting",
+      "county": "Washtenaw",
+      "date": "2027-03-10",
+      "time": "19:00",
+      "end_time": "20:30",
+      "location": "",
+      "city": "",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Party Meeting",
+      "category": "party-meeting",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/wcdp-county-committee-quarterly-meeting-2-2/2027-03-10/",
+      "description": "Regular quarterly county committee meetings, please add these dates to your calendars: In 2027: March 10 June 9 September 8 December 8 In 2028: March 8 June 14 September 13 December […]"
     }
   ]
 }
