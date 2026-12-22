@@ -1,9 +1,9 @@
 {
   "organization": "Freedmen Agenda League of Michigan",
   "feed": "Public Engagement Opportunities",
-  "last_updated": "2026-12-21T19:29:58.082095-05:00",
+  "last_updated": "2026-12-22T08:55:23.269173-05:00",
   "timezone": "America/Detroit",
-  "event_count": 0,
+  "event_count": 5,
   "counties_tracked": [
     "Ingham",
     "Wayne",
@@ -14,9 +14,14 @@
     "Ingham": 0,
     "Wayne": 0,
     "Oakland": 0,
-    "Washtenaw": 0
+    "Washtenaw": 5
   },
-  "category_counts": {},
+  "category_counts": {
+    "party-meeting": 2,
+    "training": 1,
+    "civic": 1,
+    "volunteer": 1
+  },
   "sources": [
     {
       "id": "ingham-democrats",
@@ -91,5 +96,91 @@
       "url": "https://www.washtenawdems.org/calendar/list/"
     }
   ],
-  "events": []
+  "events": [
+    {
+      "id": "5d661f2c4ac671e0",
+      "title": "WCDP Monthly Meeting – January 9th",
+      "county": "Washtenaw",
+      "date": "2027-01-09",
+      "time": "09:15",
+      "end_time": "12:00",
+      "location": "300 West Michigan Ave 300 West Michigan Ave, Ypsilanti, MI, United States",
+      "city": "Ypsilanti",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Party Meeting",
+      "category": "party-meeting",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/video-added-wcdp-monthly-meeting-january-3rd/",
+      "description": "WCDP Monthly Meeting - January Sat Jan 9, 9:15 – 12:00 pm; Huron Room, 300 West Michigan Ave, Ypsilanti 48197 9:15 Meet and Greet 9:45 Mary Hall-Thiam, A2 Dems Chair […]"
+    },
+    {
+      "id": "639f4236c5830dfd",
+      "title": "CSC FOIA Workshop – Ann Arbor Library -Pittsfield Branch",
+      "county": "Washtenaw",
+      "date": "2027-01-09",
+      "time": "12:00",
+      "end_time": "14:00",
+      "location": "Ann Arbor District Library - Pittsfield Branch 2359 Oak Valley Dr., Ann Arbor, MI, United States",
+      "city": "Ann Arbor",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Training / Workshop",
+      "category": "training",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/csc-foia-workshop-ann-arbor-library-pittsfield-branch/",
+      "description": "Workshop · Hosted by Coalition to Shut the Camps Time Saturday, January 9, 2027 12 – 2pm EST Location Ann Arbor Library - Pittsfield Branch 2359 Oak Valley Dr Ann […]"
+    },
+    {
+      "id": "d29b83e2ebeabf60",
+      "title": "January Washtenaw Alliance Meeting",
+      "county": "Washtenaw",
+      "date": "2027-01-10",
+      "time": "15:00",
+      "end_time": "17:00",
+      "location": "Please RSVP for Location , United States",
+      "city": "",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Public Event",
+      "category": "civic",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/january-washtenaw-alliance-meeting/",
+      "description": "It’s a new day in the MI State Legislature! As our representatives and senators convene to determine their priorities and timelines for legislation, the Washtenaw Alliance invites you to meet […]"
+    },
+    {
+      "id": "15fab095e80940d0",
+      "title": "What’s Happening in the State Legislature? Washtenaw Volunteer Huddle",
+      "county": "Washtenaw",
+      "date": "2027-01-25",
+      "time": "18:30",
+      "end_time": "20:00",
+      "location": "Private Address Ann Arbor, MI, United States",
+      "city": "Ann Arbor",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Volunteer",
+      "category": "volunteer",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/whats-happening-in-the-state-legislature-washtenaw-volunteer-huddle/",
+      "description": "Meeting · Hosted by Michigan LCV Time Monday, January 25, 2027 6:30 – 8pm EST Location This event's address is private. Sign up for more details. About this event Join […]"
+    },
+    {
+      "id": "7cef10663205cbec",
+      "title": "WCDP County Committee – Quarterly Meeting",
+      "county": "Washtenaw",
+      "date": "2027-03-10",
+      "time": "19:00",
+      "end_time": "20:30",
+      "location": "",
+      "city": "",
+      "host": "Washtenaw County Democratic Party Calendar",
+      "type": "Party Meeting",
+      "category": "party-meeting",
+      "source_name": "Washtenaw County Democratic Party",
+      "source_url": "https://www.washtenawdems.org/calendar/list/",
+      "event_url": "https://www.washtenawdems.org/calendar/wcdp-county-committee-quarterly-meeting-2-2/2027-03-10/",
+      "description": "Regular quarterly county committee meetings, please add these dates to your calendars: In 2027: March 10 June 9 September 8 December 8 In 2028: March 8 June 14 September 13 December […]"
+    }
+  ]
 }
